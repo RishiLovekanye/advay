@@ -1,0 +1,1 @@
+{ "name": "advay-frontend", "private": true, "scripts": { "build": "node build.mjs" } }
