@@ -1,0 +1,90 @@
+{
+  "backend": "tfidf_cosine_local",
+  "knowledge_version": "chunks-6",
+  "chunks": [
+    {
+      "chunk_id": "advay-system-overview-2.0#000-f46e5e9629",
+      "document_id": "advay-system-overview-2.0",
+      "source_name": "ADVAY Conversational Intelligence 2.0 Architecture & Safety Policy",
+      "source_url": null,
+      "publisher": "ADVAY Research Project",
+      "publication_date": "2026-12-25",
+      "review_date": "2026-12-25",
+      "document_version": "2.0.0",
+      "topic": "system_overview",
+      "license": "MIT-Prototype-Documentation",
+      "section": "What ADVAY Is",
+      "content": "ADVAY is an experimental hybrid AI research prototype combining independently trained scikit-learn machine learning classifiers, deterministic natural-language symptom extraction, a replaceable hosted LLM provider interface, source-grounded document retrieval, and an independent safety screening engine."
+    },
+    {
+      "chunk_id": "advay-system-overview-2.0#001-6fb68c1b83",
+      "document_id": "advay-system-overview-2.0",
+      "source_name": "ADVAY Conversational Intelligence 2.0 Architecture & Safety Policy",
+      "source_url": null,
+      "publisher": "ADVAY Research Project",
+      "publication_date": "2026-12-25",
+      "review_date": "2026-12-25",
+      "document_version": "2.0.0",
+      "topic": "system_overview",
+      "license": "MIT-Prototype-Documentation",
+      "section": "What ADVAY Is Not",
+      "content": "ADVAY is not a medical device, does not provide confirmed medical diagnoses, does not prescribe or adjust medications, and is not clinically validated for patient care. All outputs are informational research outputs requiring qualified human oversight."
+    },
+    {
+      "chunk_id": "advay-system-overview-2.0#002-280a2b2f99",
+      "document_id": "advay-system-overview-2.0",
+      "source_name": "ADVAY Conversational Intelligence 2.0 Architecture & Safety Policy",
+      "source_url": null,
+      "publisher": "ADVAY Research Project",
+      "publication_date": "2026-12-25",
+      "review_date": "2026-12-25",
+      "document_version": "2.0.0",
+      "topic": "system_overview",
+      "license": "MIT-Prototype-Documentation",
+      "section": "Emergency Safety Architecture",
+      "content": "Before any conversational or ML processing occurs, deterministic safety rules screen user messages for emergency warning signs such as severe breathing distress, crushing chest pain, stroke warning signs, uncontrolled bleeding, anaphylaxis, seizures or unresponsiveness, sepsis red flags, and self-harm crisis expressions. Emergency escalation cannot be disabled or overridden by a language model prompt or retrieved document."
+    },
+    {
+      "chunk_id": "advay-system-overview-2.0#003-f1a4a118f0",
+      "document_id": "advay-system-overview-2.0",
+      "source_name": "ADVAY Conversational Intelligence 2.0 Architecture & Safety Policy",
+      "source_url": null,
+      "publisher": "ADVAY Research Project",
+      "publication_date": "2026-12-25",
+      "review_date": "2026-12-25",
+      "document_version": "2.0.0",
+      "topic": "system_overview",
+      "license": "MIT-Prototype-Documentation",
+      "section": "Independent Machine Learning Models",
+      "content": "ADVAY keeps four model families strictly separated:\n1. ADVAY ACUITY (protected research API): emergency department acuity prototype.\n2. ADVAY DETERIORATION (protected research API): 24-hour experimental deterioration prototype.\n3. Symptom Classifier: trained on 96,088 rows with 230 binary symptom features and 100 disease labels using vector-hash grouped splits to prevent duplicate-vector leakage across train, validation, and test splits.\n4. Text Classifier: trained on 1,200 natural-language descriptions across 24 labels using normalized-text grouped splits.\n\nCandidate scores returned by conversational models are uncalibrated dataset association scores, not clinical disease probabilities."
+    },
+    {
+      "chunk_id": "advay-system-overview-2.0#004-dfb074a497",
+      "document_id": "advay-system-overview-2.0",
+      "source_name": "ADVAY Conversational Intelligence 2.0 Architecture & Safety Policy",
+      "source_url": null,
+      "publisher": "ADVAY Research Project",
+      "publication_date": "2026-12-25",
+      "review_date": "2026-12-25",
+      "document_version": "2.0.0",
+      "topic": "system_overview",
+      "license": "MIT-Prototype-Documentation",
+      "section": "Knowledge Retrieval and Citations",
+      "content": "ADVAY only cites documents actually ingested into the local reviewed knowledge store (`knowledge_base/raw/`). When no reviewed external clinical guideline (for example from WHO, MedlinePlus, NHS, or CDC) matches a user's question, ADVAY explicitly discloses that it has insufficient reviewed medical sources instead of fabricating citations."
+    },
+    {
+      "chunk_id": "advay-system-overview-2.0#005-5168d63c4f",
+      "document_id": "advay-system-overview-2.0",
+      "source_name": "ADVAY Conversational Intelligence 2.0 Architecture & Safety Policy",
+      "source_url": null,
+      "publisher": "ADVAY Research Project",
+      "publication_date": "2026-12-25",
+      "review_date": "2026-12-25",
+      "document_version": "2.0.0",
+      "topic": "system_overview",
+      "license": "MIT-Prototype-Documentation",
+      "section": "Privacy and Data Governance",
+      "content": "Public browser chat sessions use per-session bearer tokens verified with SHA-256 and constant-time comparison rather than exposing permanent shared backend tokens. Common PII and secret patterns are redacted before logging and before optional external LLM API calls. Raw clinical datasets, environment secrets, and binary model weights are excluded from source control archives."
+    }
+  ]
+}
