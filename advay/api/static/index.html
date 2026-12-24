@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADVAY — Health Intelligence Prototype</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f2544'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='bold' fill='white'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/config.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="disclaimer-bar" role="note" aria-label="Prototype informational disclaimer">
+    <strong>EXPERIMENTAL RESEARCH PROTOTYPE — NOT FOR CLINICAL USE</strong>
+    <span>Informational research prototype only; not a medical diagnosis or clinical care system. For emergencies, contact local emergency services immediately (112 / 108 / 911 / 999).</span>
+  </div>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="ADVAY navigation">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true">A</div>
+        <div>
+          <div class="brand-name">ADVAY</div>
+          <div class="brand-tag">Health Intelligence · Prototype</div>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-navy sidebar-new-btn" id="new-chat-btn">
+        + New conversation
+      </button>
+
+      <nav class="nav-list" aria-label="Workspace sections">
+        <button type="button" class="nav-item is-active" data-view="assistant" id="nav-assistant" aria-current="page">
+          Assistant
+        </button>
+        <button type="button" class="nav-item" data-view="history" id="nav-history">
+          Conversation History
+        </button>
+        <button type="button" class="nav-item" data-view="transparency" id="nav-transparency">
+          Information &amp; Transparency
+        </button>
+        <button type="button" class="nav-item" data-view="research" id="nav-research">
+          Research Workbench
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-pill" id="engine-status" aria-live="polite">Checking service…</div>
+        <div class="status-note" id="llm-mode-note">Initializing runtime status</div>
+      </div>
+    </aside>
+
+    <main id="main-content" class="main-area" tabindex="-1">
+      <!-- 01. Assistant View -->
+      <section id="view-assistant" class="view-panel" aria-labelledby="assistant-heading">
+        <header class="view-header">
+          <div>
+            <h1 id="assistant-heading">Health Assistant</h1>
+            <p class="view-sub" id="active-session-label">Per-session isolated conversation</p>
+          </div>
+          <div class="header-meta">
+            <span class="meta-badge" id="safety-badge">Safety screening active</span>
+          </div>
+        </header>
+
+        <div class="chat-scroll" id="chat-messages" role="log" aria-live="polite" aria-label="Conversation messages">
+          <div class="empty-state" id="empty-state">
+            <h2>How can I help you today?</h2>
+            <p>Ask a general question about ADVAY or describe symptoms you are experiencing. Emergency warning signs are screened deterministically before any model runs.</p>
+            <div class="starter-grid" aria-label="Example prompts">
+              <button type="button" class="starter-chip" data-prompt="I've been having headaches, nausea, and dizziness for two days, but no fever.">
+                Describe symptoms with duration &amp; negation
+              </button>
+              <button type="button" class="starter-chip" data-prompt="How does ADVAY combine ML models, safety checks, and citations?">
+                How ADVAY works
+              </button>
+              <button type="button" class="starter-chip" data-prompt="I have severe chest pain radiating to my left arm and I'm struggling to breathe.">
+                Test emergency escalation screening
+              </button>
+              <button type="button" class="starter-chip" data-prompt="What are the current limitations of ADVAY's datasets and models?">
+                Limitations &amp; transparency
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <form id="chat-form" class="composer" aria-label="Send a message">
+          <label for="chat-input" class="sr-only">Message ADVAY</label>
+          <textarea
+            id="chat-input"
+            name="message"
+            rows="2"
+            maxlength="4000"
+            placeholder="Describe symptoms or ask a question about ADVAY… (Enter to send, Shift+Enter for new line)"
+            required
+          ></textarea>
+          <div class="composer-actions">
+            <span class="composer-note">Informational assistance only · Do not enter real personal identifiers</span>
+            <button type="submit" class="btn btn-navy" id="send-btn">Send</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- 02. Conversation History View -->
+      <section id="view-history" class="view-panel" aria-labelledby="history-heading" hidden>
+        <header class="view-header">
+          <div>
+            <h1 id="history-heading">Conversation History</h1>
+            <p class="view-sub">Session tokens stay isolated per conversation in this browser.</p>
+          </div>
+          <button type="button" class="btn btn-navy" id="history-new-btn">Start new session</button>
+        </header>
+
+        <div class="panel-body">
+          <div class="notice-card">
+            <strong>Privacy boundary:</strong> ADVAY never exposes shared backend tokens to the browser. Each conversation creates its own random bearer token stored only in this browser profile so you can resume, rename, or delete it. Deleting removes the record from the backend SQLite store.
+          </div>
+          <div id="history-list" class="history-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 03. Information & Transparency View -->
+      <section id="view-transparency" class="view-panel" aria-labelledby="transparency-heading" hidden>
+        <header class="view-header">
+          <div>
+            <h1 id="transparency-heading">Information &amp; Transparency</h1>
+            <p class="view-sub">Hybrid architecture, verified model metrics, dataset caveats, and safety boundaries.</p>
+          </div>
+        </header>
+
+        <div class="panel-body stack-lg">
+          <article class="info-card">
+            <h2>Hybrid Architecture Principle</h2>
+            <p>The language model is not the medical intelligence engine. ADVAY separates deterministic emergency safety screening, rule-based NLP symptom extraction (preserving denied, historical, hypothetical, and other-person status), independent scikit-learn classifiers, source-tracked retrieval, and optional hosted LLM synthesis.</p>
+          </article>
+
+          <article class="info-card">
+            <h2>Verified Experimental Model Summary</h2>
+            <p class="muted-text">All metrics below are measured directly from reproducible grouped holdout test splits. Candidate scores are uncalibrated dataset association scores, never disease probabilities.</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Model Family</th>
+                    <th scope="col">Selected Baseline</th>
+                    <th scope="col">Dataset &amp; Split</th>
+                    <th scope="col">Primary Test Metric</th>
+                    <th scope="col">Status &amp; Key Caveat</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Symptom Classifier</td>
+                    <td>Logistic Regression</td>
+                    <td>96,088 rows, 230 binary cols, 100 classes (vector-hash grouped)</td>
+                    <td>Macro F1: 0.895 · Balanced Acc: 0.898</td>
+                    <td>Conflict-vector slice accuracy: 0.377 (n=1,744). 100/100 class overlap with symptomssingle.csv.</td>
+                  </tr>
+                  <tr>
+                    <td>Text Classifier</td>
+                    <td>TF-IDF + Linear SVM</td>
+                    <td>1,200 rows, 24 classes (normalized-text grouped)</td>
+                    <td>Macro F1: 0.979 · Balanced Acc: 0.987</td>
+                    <td>Only 50 curated examples/class — not generalizable to real-world chat without validation.</td>
+                  </tr>
+                  <tr>
+                    <td>ADVAY ACUITY</td>
+                    <td>Protected API</td>
+                    <td>MIMIC-IV-ED Demo / Synthetic dev</td>
+                    <td>Available via Research Workbench</td>
+                    <td>Requires ADVAY_API_TOKEN. Synthetic/demo data only.</td>
+                  </tr>
+                  <tr>
+                    <td>ADVAY DETERIORATION</td>
+                    <td>Protected API</td>
+                    <td>MIMIC-IV Demo / Synthea proxy</td>
+                    <td>Available via Research Workbench</td>
+                    <td>Requires ADVAY_API_TOKEN. Proxy outcome, not clinically validated.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div id="live-model-registry" class="registry-grid" aria-live="polite"></div>
+          </article>
+
+          <article class="info-card">
+            <h2>Knowledge Sources, Safety &amp; Privacy Policy</h2>
+            <ul class="clean-list">
+              <li><strong>No fabricated citations:</strong> Only reviewed documents indexed in <code>knowledge_base/raw/</code> are cited. External clinical sources (WHO, MedlinePlus, NHS, CDC) must pass license and review-date verification before ingestion.</li>
+              <li><strong>Independent safety screening:</strong> Red-flag categories (breathing distress, cardiac chest pain, stroke signs, severe bleeding, anaphylaxis, seizures/unresponsiveness, sepsis red flags, self-harm crisis) short-circuit LLM and ML inference immediately.</li>
+              <li><strong>Privacy &amp; data governance:</strong> Emails, phone numbers, IDs, and bearer tokens are redacted prior to storage and optional external LLM API calls. Use synthetic conversations only during prototype testing.</li>
+              <li><strong>Human oversight:</strong> Every ML score and informational reply requires qualified human review and carries explicit non-diagnostic labeling.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04. Protected Research Workbench View -->
+      <section id="view-research" class="view-panel" aria-labelledby="research-heading" hidden>
+        <header class="view-header">
+          <div>
+            <h1 id="research-heading">Research Workbench (Protected)</h1>
+            <p class="view-sub">Existing ACUITY (ESI 1–5) and 24h DETERIORATION experimental prediction API.</p>
+          </div>
+        </header>
+
+        <div class="panel-body stack-lg">
+          <div class="info-card">
+            <h2>Research API Authentication</h2>
+            <form id="auth-form" class="auth-form" novalidate>
+              <div class="field inline-field">
+                <label for="api-token">Bearer Token (<code>ADVAY_API_TOKEN</code>)</label>
+                <input
+                  type="password"
+                  id="api-token"
+                  name="api_token"
+                  autocomplete="current-password"
+                  spellcheck="false"
+                  required
+                >
+                <span class="hint">Kept in JavaScript memory only; never saved to localStorage. Separate from public chat session tokens.</span>
+              </div>
+              <button type="submit" class="btn btn-navy">Connect &amp; Load Models</button>
+            </form>
+            <p id="auth-feedback" class="status-msg" aria-live="polite"></p>
+          </div>
+
+          <div class="tablist" role="tablist" aria-label="Protected research models">
+            <button type="button" role="tab" id="tab-acuity" aria-selected="true" aria-controls="panel-acuity" tabindex="0">
+              ADVAY ACUITY (ESI 1–5)
+            </button>
+            <button type="button" role="tab" id="tab-deterioration" aria-selected="false" aria-controls="panel-deterioration" tabindex="-1">
+              ADVAY DETERIORATION (24h)
+            </button>
+            <button type="button" role="tab" id="tab-models" aria-selected="false" aria-controls="panel-models" tabindex="-1">
+              Loaded Bundles
+            </button>
+          </div>
+
+          <div id="panel-acuity" role="tabpanel" aria-labelledby="tab-acuity">
+            <div class="panel-grid">
+              <div class="info-card">
+                <div class="section-head">
+                  <h2>Initial Triage Inputs</h2>
+                  <div class="preset-group">
+                    <button type="button" class="btn btn-outline" data-preset="acuity-high">High-Acuity Sample</button>
+                    <button type="button" class="btn btn-outline" data-preset="acuity-low">Low-Acuity Sample</button>
+                    <button type="button" class="btn btn-ghost" data-clear="acuity">Clear</button>
+                  </div>
+                </div>
+                <form id="form-acuity" novalidate>
+                  <div id="fields-acuity" class="fields-grid"></div>
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-navy">Run Experimental Acuity Prediction</button>
+                  </div>
+                </form>
+              </div>
+              <div class="info-card">
+                <h2>Output</h2>
+                <div id="result-acuity" aria-live="polite">
+                  <p class="muted-text">Authenticate with <code>ADVAY_API_TOKEN</code> to run protected predictions.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-deterioration" role="tabpanel" aria-labelledby="tab-deterioration" hidden>
+            <div class="panel-grid">
+              <div class="info-card">
+                <div class="section-head">
+                  <h2>Initial Assessment Inputs</h2>
+                  <div class="preset-group">
+                    <button type="button" class="btn btn-outline" data-preset="det-elevated">Elevated-Risk Sample</button>
+                    <button type="button" class="btn btn-outline" data-preset="det-stable">Stable Sample</button>
+                    <button type="button" class="btn btn-ghost" data-clear="deterioration">Clear</button>
+                  </div>
+                </div>
+                <form id="form-deterioration" novalidate>
+                  <div id="fields-deterioration" class="fields-grid"></div>
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-navy">Run Experimental 24h Prediction</button>
+                  </div>
+                </form>
+              </div>
+              <div class="info-card">
+                <h2>Output</h2>
+                <div id="result-deterioration" aria-live="polite">
+                  <p class="muted-text">Authenticate with <code>ADVAY_API_TOKEN</code> to run protected predictions.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-models" role="tabpanel" aria-labelledby="tab-models" hidden>
+            <div class="info-card">
+              <h2>Verified Research Artifacts</h2>
+              <div id="models-metadata" class="registry-grid" aria-live="polite">
+                <p class="muted-text">Connect with <code>ADVAY_API_TOKEN</code> to inspect loaded SHA-256 artifacts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
