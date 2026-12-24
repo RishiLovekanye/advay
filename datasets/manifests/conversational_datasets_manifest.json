@@ -1,0 +1,70 @@
+{
+  "diseases_and_symptoms": {
+    "dataset_id": "diseases_and_symptoms_structured_v1",
+    "filename": "Diseases_and_Symptoms_dataset.csv",
+    "sha256": "01ad1d8ce5d5489eb7ff67d6ecce65486d50517d85738d28f7437307ffc03448",
+    "publisher_and_license": "unverified_user_uploaded_csv",
+    "rows": 96088,
+    "columns": 231,
+    "feature_count": 230,
+    "n_classes": 100,
+    "min_class_count": 803,
+    "max_class_count": 1219,
+    "total_nulls": 0,
+    "exact_duplicate_rows": 0,
+    "rows_with_repeated_feature_vector": 8924,
+    "unique_conflicting_feature_vectors": 4046,
+    "total_rows_with_label_conflict": 8924,
+    "feature_value_set": [
+      0,
+      1
+    ],
+    "intended_use": "experimental_structured_symptom_classifier",
+    "clinical_validity": "not_clinically_validated"
+  },
+  "symptom2disease": {
+    "dataset_id": "symptom2disease_nlp_v1",
+    "filename": "Symptom2Disease.csv",
+    "sha256": "00c14a2f38c041179d24a91de80c4b3a9d105f58982aa52e96a7226ca994dba8",
+    "publisher_and_license": "unverified_user_uploaded_csv",
+    "rows": 1200,
+    "columns": [
+      "Unnamed: 0",
+      "label",
+      "text"
+    ],
+    "n_classes": 24,
+    "min_class_count": 50,
+    "max_class_count": 50,
+    "total_nulls": 0,
+    "extra_duplicate_text_rows": 47,
+    "rows_sharing_duplicate_text": 90,
+    "conflicting_duplicate_texts": 0,
+    "intended_use": "experimental_nlp_baseline_and_extraction_testing",
+    "clinical_validity": "not_clinically_validated_small_sample"
+  },
+  "symptomssingle": {
+    "dataset_id": "symptomssingle_associations_v1",
+    "filename": "symptomssingle.csv",
+    "sha256": "9e7662a14f01048161aa8f42cb66c14094e3116bb8114cf1f3a0f381cd7b9586",
+    "publisher_and_license": "unverified_user_uploaded_csv",
+    "total_rows": 796,
+    "parsed_rows": 796,
+    "failed_rows": 0,
+    "extracted_association_records": 9102,
+    "unique_diseases": 796,
+    "unique_symptoms": 376,
+    "raw_numeric_min": 1.0,
+    "raw_numeric_max": 100.0,
+    "value_semantics": "unverified_source_number_not_probability",
+    "intended_use": "symptom_disease_association_inspection_only",
+    "clinical_validity": "not_clinically_validated_unverified_numeric_provenance"
+  },
+  "cross_dataset_overlap": {
+    "disease_overlap_ds_and_symptomssingle": 100,
+    "disease_overlap_ds_and_s2d": 6,
+    "symptom_overlap_ds_and_symptomssingle": 229,
+    "note": "Datasets are kept strictly separate and NEVER merged into one training table. Exact disease/symptom overlap signals potential shared upstream provenance."
+  },
+  "canonical_vocabulary_entries": 314
+}

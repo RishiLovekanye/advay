@@ -1,0 +1,2514 @@
+[
+  {
+    "raw_phrase": "abdominal pain",
+    "canonical_id": "sharp_abdominal_pain",
+    "dataset_column": "sharp abdominal pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Quality unspecified."
+  },
+  {
+    "raw_phrase": "abnormal appearing skin",
+    "canonical_id": "abnormal_appearing_skin",
+    "dataset_column": "abnormal appearing skin",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "abnormal breathing sounds",
+    "canonical_id": "abnormal_breathing_sounds",
+    "dataset_column": "abnormal breathing sounds",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "abnormal involuntary movements",
+    "canonical_id": "abnormal_involuntary_movements",
+    "dataset_column": "abnormal involuntary movements",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "abnormal movement of eyelid",
+    "canonical_id": "abnormal_movement_of_eyelid",
+    "dataset_column": "abnormal movement of eyelid",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "abusing alcohol",
+    "canonical_id": "abusing_alcohol",
+    "dataset_column": "abusing alcohol",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "ache all over",
+    "canonical_id": "ache_all_over",
+    "dataset_column": "ache all over",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "acne or pimples",
+    "canonical_id": "acne_or_pimples",
+    "dataset_column": "acne or pimples",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "allergic reaction",
+    "canonical_id": "allergic_reaction",
+    "dataset_column": "allergic reaction",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "ankle pain",
+    "canonical_id": "ankle_pain",
+    "dataset_column": "ankle pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "ankle swelling",
+    "canonical_id": "ankle_swelling",
+    "dataset_column": "ankle swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "antisocial behavior",
+    "canonical_id": "antisocial_behavior",
+    "dataset_column": "antisocial behavior",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "anxiety and nervousness",
+    "canonical_id": "anxiety_and_nervousness",
+    "dataset_column": "anxiety and nervousness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "anxious",
+    "canonical_id": "anxiety_and_nervousness",
+    "dataset_column": "anxiety and nervousness",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "apnea",
+    "canonical_id": "apnea",
+    "dataset_column": "apnea",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "arm lump or mass",
+    "canonical_id": "arm_lump_or_mass",
+    "dataset_column": "arm lump or mass",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "arm pain",
+    "canonical_id": "arm_pain",
+    "dataset_column": "arm pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "arm stiffness or tightness",
+    "canonical_id": "arm_stiffness_or_tightness",
+    "dataset_column": "arm stiffness or tightness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "arm swelling",
+    "canonical_id": "arm_swelling",
+    "dataset_column": "arm swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "arm weakness",
+    "canonical_id": "arm_weakness",
+    "dataset_column": "arm weakness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "back cramps or spasms",
+    "canonical_id": "back_cramps_or_spasms",
+    "dataset_column": "back cramps or spasms",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "back mass or lump",
+    "canonical_id": "back_mass_or_lump",
+    "dataset_column": "back mass or lump",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "back pain",
+    "canonical_id": "back_pain",
+    "dataset_column": "back pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "back stiffness or tightness",
+    "canonical_id": "back_stiffness_or_tightness",
+    "dataset_column": "back stiffness or tightness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "backache",
+    "canonical_id": "back_pain",
+    "dataset_column": "back pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "belly pain",
+    "canonical_id": "sharp_abdominal_pain",
+    "dataset_column": "sharp abdominal pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Location and quality unspecified."
+  },
+  {
+    "raw_phrase": "bleeding from ear",
+    "canonical_id": "bleeding_from_ear",
+    "dataset_column": "bleeding from ear",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "bleeding from eye",
+    "canonical_id": "bleeding_from_eye",
+    "dataset_column": "bleeding from eye",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "bleeding gums",
+    "canonical_id": "bleeding_gums",
+    "dataset_column": "bleeding gums",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "blindness",
+    "canonical_id": "blindness",
+    "dataset_column": "blindness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "blocked nose",
+    "canonical_id": "nasal_congestion",
+    "dataset_column": "nasal congestion",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "blood clots during menstrual periods",
+    "canonical_id": "blood_clots_during_menstrual_periods",
+    "dataset_column": "blood clots during menstrual periods",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "blood in my stool",
+    "canonical_id": "blood_in_stool",
+    "dataset_column": "blood in stool",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "blood in my urine",
+    "canonical_id": "blood_in_urine",
+    "dataset_column": "blood in urine",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "blood in stool",
+    "canonical_id": "blood_in_stool",
+    "dataset_column": "blood in stool",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "blood in urine",
+    "canonical_id": "blood_in_urine",
+    "dataset_column": "blood in urine",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "bloody stool",
+    "canonical_id": "blood_in_stool",
+    "dataset_column": "blood in stool",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "bloody stools",
+    "canonical_id": "blood_in_stool",
+    "dataset_column": "blood in stool",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "bloody urine",
+    "canonical_id": "blood_in_urine",
+    "dataset_column": "blood in urine",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "blurred vision",
+    "canonical_id": "diminished_vision",
+    "dataset_column": "diminished vision",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Blurring differs from acuity loss."
+  },
+  {
+    "raw_phrase": "blurry vision",
+    "canonical_id": "diminished_vision",
+    "dataset_column": "diminished vision",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Blurring differs from acuity loss."
+  },
+  {
+    "raw_phrase": "bones are painful",
+    "canonical_id": "bones_are_painful",
+    "dataset_column": "bones are painful",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "breathing fast",
+    "canonical_id": "breathing_fast",
+    "dataset_column": "breathing fast",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "breathless",
+    "canonical_id": "shortness_of_breath",
+    "dataset_column": "shortness of breath",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "burning abdominal pain",
+    "canonical_id": "burning_abdominal_pain",
+    "dataset_column": "burning abdominal pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "burning chest pain",
+    "canonical_id": "burning_chest_pain",
+    "dataset_column": "burning chest pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "burning when i pee",
+    "canonical_id": "painful_urination",
+    "dataset_column": "painful urination",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "can't catch my breath",
+    "canonical_id": "shortness_of_breath",
+    "dataset_column": "shortness of breath",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "can't sleep",
+    "canonical_id": "insomnia",
+    "dataset_column": "insomnia",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "changes in stool appearance",
+    "canonical_id": "changes_in_stool_appearance",
+    "dataset_column": "changes in stool appearance",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "chest discomfort",
+    "canonical_id": "chest_tightness",
+    "dataset_column": "chest tightness",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "May represent pressure, pain, or tightness."
+  },
+  {
+    "raw_phrase": "chest pain",
+    "canonical_id": "sharp_chest_pain",
+    "dataset_column": "sharp chest pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Quality (sharp/pressure/burning) unspecified."
+  },
+  {
+    "raw_phrase": "chest tightness",
+    "canonical_id": "chest_tightness",
+    "dataset_column": "chest tightness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "chills",
+    "canonical_id": "chills",
+    "dataset_column": "chills",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "chilly",
+    "canonical_id": "chills",
+    "dataset_column": "chills",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "congestion in chest",
+    "canonical_id": "congestion_in_chest",
+    "dataset_column": "congestion in chest",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "constipated",
+    "canonical_id": "constipation",
+    "dataset_column": "constipation",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "constipation",
+    "canonical_id": "constipation",
+    "dataset_column": "constipation",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "coryza",
+    "canonical_id": "coryza",
+    "dataset_column": "coryza",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "cough",
+    "canonical_id": "cough",
+    "dataset_column": "cough",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "coughing",
+    "canonical_id": "cough",
+    "dataset_column": "cough",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "coughing up sputum",
+    "canonical_id": "coughing_up_sputum",
+    "dataset_column": "coughing up sputum",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "cramps and spasms",
+    "canonical_id": "cramps_and_spasms",
+    "dataset_column": "cramps and spasms",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "decreased appetite",
+    "canonical_id": "decreased_appetite",
+    "dataset_column": "decreased appetite",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "decreased heart rate",
+    "canonical_id": "decreased_heart_rate",
+    "dataset_column": "decreased heart rate",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "delusions or hallucinations",
+    "canonical_id": "delusions_or_hallucinations",
+    "dataset_column": "delusions or hallucinations",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "depressed",
+    "canonical_id": "depression",
+    "dataset_column": "depression",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Mood vs clinical depression requires assessment."
+  },
+  {
+    "raw_phrase": "depression",
+    "canonical_id": "depression",
+    "dataset_column": "depression",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "depressive or psychotic symptoms",
+    "canonical_id": "depressive_or_psychotic_symptoms",
+    "dataset_column": "depressive or psychotic symptoms",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "diaper rash",
+    "canonical_id": "diaper_rash",
+    "dataset_column": "diaper rash",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "diarrhea",
+    "canonical_id": "diarrhea",
+    "dataset_column": "diarrhea",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "difficulty breathing",
+    "canonical_id": "difficulty_breathing",
+    "dataset_column": "difficulty breathing",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "difficulty in swallowing",
+    "canonical_id": "difficulty_in_swallowing",
+    "dataset_column": "difficulty in swallowing",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "difficulty speaking",
+    "canonical_id": "difficulty_speaking",
+    "dataset_column": "difficulty speaking",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "diminished hearing",
+    "canonical_id": "diminished_hearing",
+    "dataset_column": "diminished hearing",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "diminished vision",
+    "canonical_id": "diminished_vision",
+    "dataset_column": "diminished vision",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "disturbance of memory",
+    "canonical_id": "disturbance_of_memory",
+    "dataset_column": "disturbance of memory",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "dizziness",
+    "canonical_id": "dizziness",
+    "dataset_column": "dizziness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "double vision",
+    "canonical_id": "double_vision",
+    "dataset_column": "double vision",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "drug abuse",
+    "canonical_id": "drug_abuse",
+    "dataset_column": "drug abuse",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "dry cough",
+    "canonical_id": "cough",
+    "dataset_column": "cough",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "dyspnea",
+    "canonical_id": "shortness_of_breath",
+    "dataset_column": "shortness of breath",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "ear pain",
+    "canonical_id": "ear_pain",
+    "dataset_column": "ear pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "earache",
+    "canonical_id": "ear_pain",
+    "dataset_column": "ear pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "elbow pain",
+    "canonical_id": "elbow_pain",
+    "dataset_column": "elbow pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "elbow swelling",
+    "canonical_id": "elbow_swelling",
+    "dataset_column": "elbow swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "excessive anger",
+    "canonical_id": "excessive_anger",
+    "dataset_column": "excessive anger",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "excessive urination at night",
+    "canonical_id": "excessive_urination_at_night",
+    "dataset_column": "excessive urination at night",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "exhausted",
+    "canonical_id": "fatigue",
+    "dataset_column": "fatigue",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "eye burns or stings",
+    "canonical_id": "eye_burns_or_stings",
+    "dataset_column": "eye burns or stings",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "eye redness",
+    "canonical_id": "eye_redness",
+    "dataset_column": "eye redness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "eyelid lesion or rash",
+    "canonical_id": "eyelid_lesion_or_rash",
+    "dataset_column": "eyelid lesion or rash",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "eyelid swelling",
+    "canonical_id": "eyelid_swelling",
+    "dataset_column": "eyelid swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "facial pain",
+    "canonical_id": "facial_pain",
+    "dataset_column": "facial pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "fainting",
+    "canonical_id": "fainting",
+    "dataset_column": "fainting",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "fatigue",
+    "canonical_id": "fatigue",
+    "dataset_column": "fatigue",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "fears and phobias",
+    "canonical_id": "fears_and_phobias",
+    "dataset_column": "fears and phobias",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "febrile",
+    "canonical_id": "fever",
+    "dataset_column": "fever",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "feeling dizzy",
+    "canonical_id": "dizziness",
+    "dataset_column": "dizziness",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "feeling ill",
+    "canonical_id": "feeling_ill",
+    "dataset_column": "feeling ill",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "feeling nauseated",
+    "canonical_id": "nausea",
+    "dataset_column": "nausea",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "feeling nauseous",
+    "canonical_id": "nausea",
+    "dataset_column": "nausea",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "fever",
+    "canonical_id": "fever",
+    "dataset_column": "fever",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "flu-like syndrome",
+    "canonical_id": "flu_like_syndrome",
+    "dataset_column": "flu-like syndrome",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "fluid in ear",
+    "canonical_id": "fluid_in_ear",
+    "dataset_column": "fluid in ear",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "fluid retention",
+    "canonical_id": "fluid_retention",
+    "dataset_column": "fluid retention",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "focal weakness",
+    "canonical_id": "focal_weakness",
+    "dataset_column": "focal weakness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "foot or toe pain",
+    "canonical_id": "foot_or_toe_pain",
+    "dataset_column": "foot or toe pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "foot or toe swelling",
+    "canonical_id": "foot_or_toe_swelling",
+    "dataset_column": "foot or toe swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "foreign body sensation in eye",
+    "canonical_id": "foreign_body_sensation_in_eye",
+    "dataset_column": "foreign body sensation in eye",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "frequent menstruation",
+    "canonical_id": "frequent_menstruation",
+    "dataset_column": "frequent menstruation",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "frequent urination",
+    "canonical_id": "frequent_urination",
+    "dataset_column": "frequent urination",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "frontal headache",
+    "canonical_id": "frontal_headache",
+    "dataset_column": "frontal headache",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "groin pain",
+    "canonical_id": "groin_pain",
+    "dataset_column": "groin pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "gum pain",
+    "canonical_id": "gum_pain",
+    "dataset_column": "gum pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hand or finger lump or mass",
+    "canonical_id": "hand_or_finger_lump_or_mass",
+    "dataset_column": "hand or finger lump or mass",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hand or finger pain",
+    "canonical_id": "hand_or_finger_pain",
+    "dataset_column": "hand or finger pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hand or finger stiffness or tightness",
+    "canonical_id": "hand_or_finger_stiffness_or_tightness",
+    "dataset_column": "hand or finger stiffness or tightness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hand or finger swelling",
+    "canonical_id": "hand_or_finger_swelling",
+    "dataset_column": "hand or finger swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hand or finger weakness",
+    "canonical_id": "hand_or_finger_weakness",
+    "dataset_column": "hand or finger weakness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hard time breathing",
+    "canonical_id": "shortness_of_breath",
+    "dataset_column": "shortness of breath",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "head hurts",
+    "canonical_id": "headache",
+    "dataset_column": "headache",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "headache",
+    "canonical_id": "headache",
+    "dataset_column": "headache",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "headaches",
+    "canonical_id": "headache",
+    "dataset_column": "headache",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "heart pounding",
+    "canonical_id": "palpitations",
+    "dataset_column": "palpitations",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "heart racing",
+    "canonical_id": "palpitations",
+    "dataset_column": "palpitations",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "May represent tachycardia or palpitations."
+  },
+  {
+    "raw_phrase": "heartburn",
+    "canonical_id": "heartburn",
+    "dataset_column": "heartburn",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "heavy menstrual flow",
+    "canonical_id": "heavy_menstrual_flow",
+    "dataset_column": "heavy menstrual flow",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hemoptysis",
+    "canonical_id": "hemoptysis",
+    "dataset_column": "hemoptysis",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hesitancy",
+    "canonical_id": "hesitancy",
+    "dataset_column": "hesitancy",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "high fever",
+    "canonical_id": "fever",
+    "dataset_column": "fever",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "high temperature",
+    "canonical_id": "fever",
+    "dataset_column": "fever",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Exact temperature reading not provided."
+  },
+  {
+    "raw_phrase": "hip pain",
+    "canonical_id": "hip_pain",
+    "dataset_column": "hip pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hip stiffness or tightness",
+    "canonical_id": "hip_stiffness_or_tightness",
+    "dataset_column": "hip stiffness or tightness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hoarse voice",
+    "canonical_id": "hoarse_voice",
+    "dataset_column": "hoarse voice",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hostile behavior",
+    "canonical_id": "hostile_behavior",
+    "dataset_column": "hostile behavior",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hot flashes",
+    "canonical_id": "hot_flashes",
+    "dataset_column": "hot flashes",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hurts to breath",
+    "canonical_id": "hurts_to_breath",
+    "dataset_column": "hurts to breath",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "hysterical behavior",
+    "canonical_id": "hysterical_behavior",
+    "dataset_column": "hysterical behavior",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "impotence",
+    "canonical_id": "impotence",
+    "dataset_column": "impotence",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "increased heart rate",
+    "canonical_id": "increased_heart_rate",
+    "dataset_column": "increased heart rate",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "infant feeding problem",
+    "canonical_id": "infant_feeding_problem",
+    "dataset_column": "infant feeding problem",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "infertility",
+    "canonical_id": "infertility",
+    "dataset_column": "infertility",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "insomnia",
+    "canonical_id": "insomnia",
+    "dataset_column": "insomnia",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "intermenstrual bleeding",
+    "canonical_id": "intermenstrual_bleeding",
+    "dataset_column": "intermenstrual bleeding",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "involuntary urination",
+    "canonical_id": "involuntary_urination",
+    "dataset_column": "involuntary urination",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "irregular appearing nails",
+    "canonical_id": "irregular_appearing_nails",
+    "dataset_column": "irregular appearing nails",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "irregular appearing scalp",
+    "canonical_id": "irregular_appearing_scalp",
+    "dataset_column": "irregular appearing scalp",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "irregular heartbeat",
+    "canonical_id": "irregular_heartbeat",
+    "dataset_column": "irregular heartbeat",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "irritable infant",
+    "canonical_id": "irritable_infant",
+    "dataset_column": "irritable infant",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "itchiness of eye",
+    "canonical_id": "itchiness_of_eye",
+    "dataset_column": "itchiness of eye",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "itching of skin",
+    "canonical_id": "itching_of_skin",
+    "dataset_column": "itching of skin",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "itching of the anus",
+    "canonical_id": "itching_of_the_anus",
+    "dataset_column": "itching of the anus",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "itchy",
+    "canonical_id": "itching_of_skin",
+    "dataset_column": "itching of skin",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Site of itching not specified."
+  },
+  {
+    "raw_phrase": "itchy ear(s)",
+    "canonical_id": "itchy_ears",
+    "dataset_column": "itchy ear(s)",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "itchy scalp",
+    "canonical_id": "itchy_scalp",
+    "dataset_column": "itchy scalp",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "itchy skin",
+    "canonical_id": "itching_of_skin",
+    "dataset_column": "itching of skin",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "jaundice",
+    "canonical_id": "jaundice",
+    "dataset_column": "jaundice",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "jaw swelling",
+    "canonical_id": "jaw_swelling",
+    "dataset_column": "jaw swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "joint aches",
+    "canonical_id": "joint_pain",
+    "dataset_column": "joint pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "joint pain",
+    "canonical_id": "joint_pain",
+    "dataset_column": "joint pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "kidney mass",
+    "canonical_id": "kidney_mass",
+    "dataset_column": "kidney mass",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "knee pain",
+    "canonical_id": "knee_pain",
+    "dataset_column": "knee pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "knee stiffness or tightness",
+    "canonical_id": "knee_stiffness_or_tightness",
+    "dataset_column": "knee stiffness or tightness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "knee swelling",
+    "canonical_id": "knee_swelling",
+    "dataset_column": "knee swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "lack of growth",
+    "canonical_id": "lack_of_growth",
+    "dataset_column": "lack of growth",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "lacrimation",
+    "canonical_id": "lacrimation",
+    "dataset_column": "lacrimation",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "leg pain",
+    "canonical_id": "leg_pain",
+    "dataset_column": "leg pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "leg swelling",
+    "canonical_id": "leg_swelling",
+    "dataset_column": "leg swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "leg weakness",
+    "canonical_id": "leg_weakness",
+    "dataset_column": "leg weakness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "lightheaded",
+    "canonical_id": "dizziness",
+    "dataset_column": "dizziness",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Lightheadedness may differ from vertigo."
+  },
+  {
+    "raw_phrase": "lightheadedness",
+    "canonical_id": "dizziness",
+    "dataset_column": "dizziness",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Lightheadedness may differ from vertigo."
+  },
+  {
+    "raw_phrase": "lip swelling",
+    "canonical_id": "lip_swelling",
+    "dataset_column": "lip swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "long menstrual periods",
+    "canonical_id": "long_menstrual_periods",
+    "dataset_column": "long menstrual periods",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "loose stools",
+    "canonical_id": "diarrhea",
+    "dataset_column": "diarrhea",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "loss of appetite",
+    "canonical_id": "decreased_appetite",
+    "dataset_column": "decreased appetite",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "loss of sensation",
+    "canonical_id": "loss_of_sensation",
+    "dataset_column": "loss of sensation",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "lost my appetite",
+    "canonical_id": "decreased_appetite",
+    "dataset_column": "decreased appetite",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "low back pain",
+    "canonical_id": "low_back_pain",
+    "dataset_column": "low back pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "low energy",
+    "canonical_id": "fatigue",
+    "dataset_column": "fatigue",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "low self-esteem",
+    "canonical_id": "low_self_esteem",
+    "dataset_column": "low self-esteem",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "low urine output",
+    "canonical_id": "low_urine_output",
+    "dataset_column": "low urine output",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "lower abdominal pain",
+    "canonical_id": "lower_abdominal_pain",
+    "dataset_column": "lower abdominal pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "lower body pain",
+    "canonical_id": "lower_body_pain",
+    "dataset_column": "lower body pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "mass on eyelid",
+    "canonical_id": "mass_on_eyelid",
+    "dataset_column": "mass on eyelid",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "mass or swelling around the anus",
+    "canonical_id": "mass_or_swelling_around_the_anus",
+    "dataset_column": "mass or swelling around the anus",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "melena",
+    "canonical_id": "melena",
+    "dataset_column": "melena",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "mild fever",
+    "canonical_id": "fever",
+    "dataset_column": "fever",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "mouth dryness",
+    "canonical_id": "mouth_dryness",
+    "dataset_column": "mouth dryness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "mouth pain",
+    "canonical_id": "mouth_pain",
+    "dataset_column": "mouth pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "mouth ulcer",
+    "canonical_id": "mouth_ulcer",
+    "dataset_column": "mouth ulcer",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "nasal congestion",
+    "canonical_id": "nasal_congestion",
+    "dataset_column": "nasal congestion",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "nausea",
+    "canonical_id": "nausea",
+    "dataset_column": "nausea",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "nauseous",
+    "canonical_id": "nausea",
+    "dataset_column": "nausea",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "neck mass",
+    "canonical_id": "neck_mass",
+    "dataset_column": "neck mass",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "neck pain",
+    "canonical_id": "neck_pain",
+    "dataset_column": "neck pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "neck swelling",
+    "canonical_id": "neck_swelling",
+    "dataset_column": "neck swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "nosebleed",
+    "canonical_id": "nosebleed",
+    "dataset_column": "nosebleed",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "numbness",
+    "canonical_id": "loss_of_sensation",
+    "dataset_column": "loss of sensation",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Numbness can mean paresthesia or anesthesia."
+  },
+  {
+    "raw_phrase": "obsessions and compulsions",
+    "canonical_id": "obsessions_and_compulsions",
+    "dataset_column": "obsessions and compulsions",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pain during intercourse",
+    "canonical_id": "pain_during_intercourse",
+    "dataset_column": "pain during intercourse",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pain during pregnancy",
+    "canonical_id": "pain_during_pregnancy",
+    "dataset_column": "pain during pregnancy",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pain in eye",
+    "canonical_id": "pain_in_eye",
+    "dataset_column": "pain in eye",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pain in gums",
+    "canonical_id": "pain_in_gums",
+    "dataset_column": "pain in gums",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pain in my head",
+    "canonical_id": "headache",
+    "dataset_column": "headache",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pain in testicles",
+    "canonical_id": "pain_in_testicles",
+    "dataset_column": "pain in testicles",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pain in the chest",
+    "canonical_id": "sharp_chest_pain",
+    "dataset_column": "sharp chest pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Quality unspecified."
+  },
+  {
+    "raw_phrase": "pain of the anus",
+    "canonical_id": "pain_of_the_anus",
+    "dataset_column": "pain of the anus",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pain when peeing",
+    "canonical_id": "painful_urination",
+    "dataset_column": "painful urination",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "painful menstruation",
+    "canonical_id": "painful_menstruation",
+    "dataset_column": "painful menstruation",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "painful sinuses",
+    "canonical_id": "painful_sinuses",
+    "dataset_column": "painful sinuses",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "painful urination",
+    "canonical_id": "painful_urination",
+    "dataset_column": "painful urination",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "palpitations",
+    "canonical_id": "palpitations",
+    "dataset_column": "palpitations",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "paresthesia",
+    "canonical_id": "paresthesia",
+    "dataset_column": "paresthesia",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "passed out",
+    "canonical_id": "fainting",
+    "dataset_column": "fainting",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "passing out",
+    "canonical_id": "fainting",
+    "dataset_column": "fainting",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "peeing a lot",
+    "canonical_id": "frequent_urination",
+    "dataset_column": "frequent urination",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pelvic pain",
+    "canonical_id": "pelvic_pain",
+    "dataset_column": "pelvic pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "peripheral edema",
+    "canonical_id": "peripheral_edema",
+    "dataset_column": "peripheral edema",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "perspiring",
+    "canonical_id": "sweating",
+    "dataset_column": "sweating",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "plugged feeling in ear",
+    "canonical_id": "plugged_feeling_in_ear",
+    "dataset_column": "plugged feeling in ear",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "problems during pregnancy",
+    "canonical_id": "problems_during_pregnancy",
+    "dataset_column": "problems during pregnancy",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "problems with movement",
+    "canonical_id": "problems_with_movement",
+    "dataset_column": "problems with movement",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "puking",
+    "canonical_id": "vomiting",
+    "dataset_column": "vomiting",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pulling at ears",
+    "canonical_id": "pulling_at_ears",
+    "dataset_column": "pulling at ears",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "pus draining from ear",
+    "canonical_id": "pus_draining_from_ear",
+    "dataset_column": "pus draining from ear",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "queasy",
+    "canonical_id": "nausea",
+    "dataset_column": "nausea",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "racing heart",
+    "canonical_id": "palpitations",
+    "dataset_column": "palpitations",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "May represent tachycardia or palpitations."
+  },
+  {
+    "raw_phrase": "rash",
+    "canonical_id": "skin_rash",
+    "dataset_column": "skin rash",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "rashes",
+    "canonical_id": "skin_rash",
+    "dataset_column": "skin rash",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "recent pregnancy",
+    "canonical_id": "recent_pregnancy",
+    "dataset_column": "recent pregnancy",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "rectal bleeding",
+    "canonical_id": "rectal_bleeding",
+    "dataset_column": "rectal bleeding",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "redness in ear",
+    "canonical_id": "redness_in_ear",
+    "dataset_column": "redness in ear",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "regurgitation",
+    "canonical_id": "regurgitation",
+    "dataset_column": "regurgitation",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "regurgitation.1",
+    "canonical_id": "regurgitation_1",
+    "dataset_column": "regurgitation.1",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "restlessness",
+    "canonical_id": "restlessness",
+    "dataset_column": "restlessness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "retention of urine",
+    "canonical_id": "retention_of_urine",
+    "dataset_column": "retention of urine",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "rib pain",
+    "canonical_id": "rib_pain",
+    "dataset_column": "rib pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "ringing in ear",
+    "canonical_id": "ringing_in_ear",
+    "dataset_column": "ringing in ear",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "ringing in my ears",
+    "canonical_id": "ringing_in_ear",
+    "dataset_column": "ringing in ear",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "running a fever",
+    "canonical_id": "fever",
+    "dataset_column": "fever",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "runny nose",
+    "canonical_id": "nasal_congestion",
+    "dataset_column": "nasal congestion",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Rhinorrhea differs from nasal blockage."
+  },
+  {
+    "raw_phrase": "scratchy throat",
+    "canonical_id": "sore_throat",
+    "dataset_column": "sore throat",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "seizures",
+    "canonical_id": "seizures",
+    "dataset_column": "seizures",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sharp abdominal pain",
+    "canonical_id": "sharp_abdominal_pain",
+    "dataset_column": "sharp abdominal pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sharp chest pain",
+    "canonical_id": "sharp_chest_pain",
+    "dataset_column": "sharp chest pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "shivering",
+    "canonical_id": "chills",
+    "dataset_column": "chills",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Could reflect chills or rigors."
+  },
+  {
+    "raw_phrase": "short of breath",
+    "canonical_id": "shortness_of_breath",
+    "dataset_column": "shortness of breath",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "shortness of breath",
+    "canonical_id": "shortness_of_breath",
+    "dataset_column": "shortness of breath",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "shoulder pain",
+    "canonical_id": "shoulder_pain",
+    "dataset_column": "shoulder pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "shoulder stiffness or tightness",
+    "canonical_id": "shoulder_stiffness_or_tightness",
+    "dataset_column": "shoulder stiffness or tightness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "side pain",
+    "canonical_id": "side_pain",
+    "dataset_column": "side pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sinus congestion",
+    "canonical_id": "sinus_congestion",
+    "dataset_column": "sinus congestion",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "skin dryness, peeling, scaliness, or roughness",
+    "canonical_id": "skin_dryness_peeling_scaliness_or_roughness",
+    "dataset_column": "skin dryness, peeling, scaliness, or roughness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "skin growth",
+    "canonical_id": "skin_growth",
+    "dataset_column": "skin growth",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "skin irritation",
+    "canonical_id": "skin_irritation",
+    "dataset_column": "skin irritation",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "skin lesion",
+    "canonical_id": "skin_lesion",
+    "dataset_column": "skin lesion",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "skin moles",
+    "canonical_id": "skin_moles",
+    "dataset_column": "skin moles",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "skin rash",
+    "canonical_id": "skin_rash",
+    "dataset_column": "skin rash",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "skin swelling",
+    "canonical_id": "skin_swelling",
+    "dataset_column": "skin swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sleepiness",
+    "canonical_id": "sleepiness",
+    "dataset_column": "sleepiness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sneezing",
+    "canonical_id": "sneezing",
+    "dataset_column": "sneezing",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sore joints",
+    "canonical_id": "joint_pain",
+    "dataset_column": "joint pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sore throat",
+    "canonical_id": "sore_throat",
+    "dataset_column": "sore throat",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "spots or clouds in vision",
+    "canonical_id": "spots_or_clouds_in_vision",
+    "dataset_column": "spots or clouds in vision",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "spotting or bleeding during pregnancy",
+    "canonical_id": "spotting_or_bleeding_during_pregnancy",
+    "dataset_column": "spotting or bleeding during pregnancy",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "stomach ache",
+    "canonical_id": "sharp_abdominal_pain",
+    "dataset_column": "sharp abdominal pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Location and quality unspecified."
+  },
+  {
+    "raw_phrase": "stomach bloating",
+    "canonical_id": "stomach_bloating",
+    "dataset_column": "stomach bloating",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "stomach pain",
+    "canonical_id": "sharp_abdominal_pain",
+    "dataset_column": "sharp abdominal pain",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Location and quality unspecified."
+  },
+  {
+    "raw_phrase": "struggling to breathe",
+    "canonical_id": "shortness_of_breath",
+    "dataset_column": "shortness of breath",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "stuffy nose",
+    "canonical_id": "nasal_congestion",
+    "dataset_column": "nasal congestion",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "suprapubic pain",
+    "canonical_id": "suprapubic_pain",
+    "dataset_column": "suprapubic pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sweating",
+    "canonical_id": "sweating",
+    "dataset_column": "sweating",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "sweating profusely",
+    "canonical_id": "sweating",
+    "dataset_column": "sweating",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "swelling of scrotum",
+    "canonical_id": "swelling_of_scrotum",
+    "dataset_column": "swelling of scrotum",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "swollen eye",
+    "canonical_id": "swollen_eye",
+    "dataset_column": "swollen eye",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "swollen legs",
+    "canonical_id": "leg_swelling",
+    "dataset_column": "leg swelling",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "swollen or red tonsils",
+    "canonical_id": "swollen_or_red_tonsils",
+    "dataset_column": "swollen or red tonsils",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "symptoms of bladder",
+    "canonical_id": "symptoms_of_bladder",
+    "dataset_column": "symptoms of bladder",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "symptoms of eye",
+    "canonical_id": "symptoms_of_eye",
+    "dataset_column": "symptoms of eye",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "symptoms of prostate",
+    "canonical_id": "symptoms_of_prostate",
+    "dataset_column": "symptoms of prostate",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "symptoms of the face",
+    "canonical_id": "symptoms_of_the_face",
+    "dataset_column": "symptoms of the face",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "symptoms of the kidneys",
+    "canonical_id": "symptoms_of_the_kidneys",
+    "dataset_column": "symptoms of the kidneys",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "symptoms of the scrotum and testes",
+    "canonical_id": "symptoms_of_the_scrotum_and_testes",
+    "dataset_column": "symptoms of the scrotum and testes",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "temper problems",
+    "canonical_id": "temper_problems",
+    "dataset_column": "temper problems",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "throat swelling",
+    "canonical_id": "throat_swelling",
+    "dataset_column": "throat swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "throw up",
+    "canonical_id": "vomiting",
+    "dataset_column": "vomiting",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "throwing up",
+    "canonical_id": "vomiting",
+    "dataset_column": "vomiting",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "tingling",
+    "canonical_id": "paresthesia",
+    "dataset_column": "paresthesia",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "tired",
+    "canonical_id": "fatigue",
+    "dataset_column": "fatigue",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Lay 'tired' can indicate fatigue or sleepiness."
+  },
+  {
+    "raw_phrase": "toothache",
+    "canonical_id": "toothache",
+    "dataset_column": "toothache",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "trouble breathing",
+    "canonical_id": "shortness_of_breath",
+    "dataset_column": "shortness of breath",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "trouble sleeping",
+    "canonical_id": "insomnia",
+    "dataset_column": "insomnia",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "trouble speaking",
+    "canonical_id": "difficulty_speaking",
+    "dataset_column": "difficulty speaking",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "trouble swallowing",
+    "canonical_id": "difficulty_in_swallowing",
+    "dataset_column": "difficulty in swallowing",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "unpredictable menstruation",
+    "canonical_id": "unpredictable_menstruation",
+    "dataset_column": "unpredictable menstruation",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "unusual color or odor to urine",
+    "canonical_id": "unusual_color_or_odor_to_urine",
+    "dataset_column": "unusual color or odor to urine",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "upper abdominal pain",
+    "canonical_id": "upper_abdominal_pain",
+    "dataset_column": "upper abdominal pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "uterine contractions",
+    "canonical_id": "uterine_contractions",
+    "dataset_column": "uterine contractions",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "vaginal discharge",
+    "canonical_id": "vaginal_discharge",
+    "dataset_column": "vaginal discharge",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "vaginal itching",
+    "canonical_id": "vaginal_itching",
+    "dataset_column": "vaginal itching",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "vaginal pain",
+    "canonical_id": "vaginal_pain",
+    "dataset_column": "vaginal pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "vaginal redness",
+    "canonical_id": "vaginal_redness",
+    "dataset_column": "vaginal redness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "vertigo",
+    "canonical_id": "dizziness",
+    "dataset_column": "dizziness",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": true,
+    "ambiguity_note": "Vertigo is a specific subtype of dizziness."
+  },
+  {
+    "raw_phrase": "vomiting",
+    "canonical_id": "vomiting",
+    "dataset_column": "vomiting",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "vomiting blood",
+    "canonical_id": "vomiting_blood",
+    "dataset_column": "vomiting blood",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "warts",
+    "canonical_id": "warts",
+    "dataset_column": "warts",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "weakness",
+    "canonical_id": "weakness",
+    "dataset_column": "weakness",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "weight gain",
+    "canonical_id": "weight_gain",
+    "dataset_column": "weight gain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "wheezing",
+    "canonical_id": "wheezing",
+    "dataset_column": "wheezing",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "white discharge from eye",
+    "canonical_id": "white_discharge_from_eye",
+    "dataset_column": "white discharge from eye",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "worn out",
+    "canonical_id": "fatigue",
+    "dataset_column": "fatigue",
+    "mapping_provenance": "curated_synonym",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "wrist pain",
+    "canonical_id": "wrist_pain",
+    "dataset_column": "wrist pain",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  },
+  {
+    "raw_phrase": "wrist swelling",
+    "canonical_id": "wrist_swelling",
+    "dataset_column": "wrist swelling",
+    "mapping_provenance": "exact_dataset_column",
+    "ambiguous": false,
+    "ambiguity_note": null
+  }
+]
