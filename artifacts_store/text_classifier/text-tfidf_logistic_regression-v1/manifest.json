@@ -1,0 +1,56 @@
+{
+  "run_id": "text-tfidf_logistic_regression-v1",
+  "task": "text_classifier",
+  "model_name": "tfidf_logistic_regression",
+  "model_version": "1.0.0",
+  "dataset_id": "symptom2disease_nlp_v1",
+  "dataset_sha256": "00c14a2f38c041179d24a91de80c4b3a9d105f58982aa52e96a7226ca994dba8",
+  "input_schema_version": "1.0.0",
+  "feature_names": [
+    "text"
+  ],
+  "class_labels": [
+    "Acne",
+    "Arthritis",
+    "Bronchial Asthma",
+    "Cervical spondylosis",
+    "Chicken pox",
+    "Common Cold",
+    "Dengue",
+    "Dimorphic Hemorrhoids",
+    "Fungal infection",
+    "Hypertension",
+    "Impetigo",
+    "Jaundice",
+    "Malaria",
+    "Migraine",
+    "Pneumonia",
+    "Psoriasis",
+    "Typhoid",
+    "Varicose Veins",
+    "allergy",
+    "diabetes",
+    "drug reaction",
+    "gastroesophageal reflux disease",
+    "peptic ulcer disease",
+    "urinary tract infection"
+  ],
+  "seed": 42,
+  "split_strategy": "normalized_text_group_split",
+  "train_count": 780,
+  "val_count": 182,
+  "test_count": 238,
+  "val_selection_metric": "macro_f1",
+  "val_selection_score": 0.949126,
+  "is_calibrated": false,
+  "evaluation_status": "research_baseline_unvalidated",
+  "limitations": "Experimental dataset association scores only — NOT a medical diagnosis, NOT clinically validated, and NOT calibrated disease probabilities.",
+  "package_versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "2.3.3"
+  },
+  "created_at_utc": "2026-12-24T20:17:23.807790Z",
+  "extra": {
+    "fit_seconds": 0.397
+  }
+}
