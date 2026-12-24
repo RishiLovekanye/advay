@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: advay-backend
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: ADVAY_PORT
+        value: "8000"
+      - key: ADVAY_LLM_PROVIDER
+        value: auto
+      - key: ADVAY_CORS_ORIGINS
+        sync: false
+      - key: ADVAY_API_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false

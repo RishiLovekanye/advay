@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Datasets (do not commit raw or external datasets to GitHub)
+data/
+ADVAY_DATA/
+datasets/raw/
+datasets/processed/
+knowledge_base/indexes/
+*.zip
+*.db
+*.sqlite*
+
+# Secrets & local env
+.env
+
+# Serialized model binaries (keep reproducible code & model cards; ignore .joblib binaries)
+frontend/dist/
